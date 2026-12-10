@@ -1,0 +1,10 @@
+lead_id,company,website,contact_name,tech_status,tech_skip_reason,tech_domain,tech_title,tech_count,tech_technologies,tech_cms,tech_ecommerce,tech_analytics,tech_cdn,tech_payments,tech_javascript_frameworks
+L-001,WordPress.org,wordpress.org,Alex Example,analyzed,,wordpress.org,"Blog Tool, Publishing Platform, and CMS | WordPress.org",10,Google Tag Manager | Gutenberg 24.5.0 | HSTS | MySQL | Nginx | Open Graph | PHP | Priority Hints | RSS | WordPress 7.3,WordPress,,,,,
+L-002,Laravel,https://laravel.com,Sam Sample,analyzed,,laravel.com,Laravel: Build and scale ambitious applications,9,Cloudflare | Fathom | Google Tag Manager | Laravel | Open Graph | PHP | PWA | Statamic | Workable,Statamic,,Fathom,Cloudflare,,
+L-003,Allbirds,https://www.allbirds.com,Jordan Demo,analyzed,,allbirds.com,"Allbirds: Comfortable, Sustainable Shoes & Apparel",9,Apple Pay | Cloudflare | Google Tag Manager | HSTS | HTTP/3 | Open Graph | PayPal | Priority Hints | Shopify,,Shopify,,Cloudflare,Apple Pay | PayPal,
+L-004,Hacker News,news.ycombinator.com,Priya Placeholder,analyzed,,news.ycombinator.com,Hacker News,3,HSTS | Nginx | RSS,,,,,,
+L-005,GitHub,https://github.com,Casey Test,analyzed,,github.com,GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub,9,Amazon S3 | Amazon Web Services | Contentful | GitHub Pages | HSTS | Open Graph | Priority Hints | PWA | React,Contentful,,,Amazon S3,,React
+L-006,The New York Times,nytimes.com,Robin Placeholder,skipped,"blocked: HTTP 403: the site refused the request (DataDome). It was skipped, not retried.",,,,,,,,,,
+L-007,LinkedIn,linkedin.com,Morgan Example,skipped,robots_disallowed: robots.txt disallows / for VoraLabsTechStackBot,,,,,,,,,,
+L-008,Nonexistent Example Domain,thisdomaindoesnotexist-zzz123.com,Taylor Sample,skipped,dns_error: thisdomaindoesnotexist-zzz123.com does not resolve (Name or service not known),,,,,,,,,,
+L-009,No Website Co,,Avery Demo,no website,,,,,,,,,,,
